@@ -1,0 +1,11 @@
+query_id,user_query,llm_key,llm_name,confidence,latency,has_citations,using_mock,simple_answer_preview
+1,Can I build a settlement without a connecting road?,LLM_A,Microsoft-DialoGPT,85,1.5,True,True,Yes! Here's what happens with you can build a settlement without a connecting ro...
+1,Can I build a settlement without a connecting road?,LLM_B,Google-Flan-T5,78,1.5,True,True,The rules say can i build a settlement without a connecting road works in a spec...
+2,What resources do I need to build a road?,LLM_A,Microsoft-DialoGPT,85,1.5,True,True,Yes! Here's what happens with what resources do i need to build a road.
+2,What resources do I need to build a road?,LLM_B,Google-Flan-T5,78,1.5,True,True,The rules say what resources do i need to build a road works in a specific way.
+3,How does the robber work?,LLM_A,Microsoft-DialoGPT,85,1.5,True,True,Yes! Here's what happens with how does the robber work.
+3,How does the robber work?,LLM_B,Google-Flan-T5,78,1.5,True,True,The rules say how does the robber work works in a specific way.
+4,What happens when I roll a 7?,LLM_A,Microsoft-DialoGPT,85,1.5,True,True,Yes! Here's what happens with this happens when i roll a 7.
+4,What happens when I roll a 7?,LLM_B,Google-Flan-T5,78,1.5,True,True,The rules say what happens when i roll a 7 works in a specific way.
+5,How do I win the game?,LLM_A,Microsoft-DialoGPT,85,1.5,True,True,Yes! Here's what happens with how do i win the game.
+5,How do I win the game?,LLM_B,Google-Flan-T5,78,1.5,True,True,The rules say how do i win the game works in a specific way.

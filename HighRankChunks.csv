@@ -1,0 +1,25 @@
+query,timestamp,bge-large-en_score,bge-large-en_chunk_id,bge-large-en_distance,bge-large-en_section,bge-large-en_text,all-MiniLM-L6-v2_score,all-MiniLM-L6-v2_chunk_id,all-MiniLM-L6-v2_distance,all-MiniLM-L6-v2_section,all-MiniLM-L6-v2_text,all-mpnet-base-v2_score,all-mpnet-base-v2_chunk_id,all-mpnet-base-v2_distance,all-mpnet-base-v2_section,all-mpnet-base-v2_text
+Can I build a settlement without a connecting road?,2025-10-17T17:50:57.896305,4.374833106994629,90.0,0.311094731092453,building requires specific resource combinations.,"For this reason, you can trade with other players. Make them an
+offer. A successful trade might yield you a big build. You can only build a new settlement on an unoccupied
+intersection if you have a r...",3.9865739345550537,59,0.8274330496788025,builds their second settlement and its adjacent road.,"Important: After the starting player builds, the other players
+follow counterclockwise, so the starting player in round
+one places their second settlement last. Note: If you have built all 5 of your s...",,,,,
+What resources do I need to build a road?,2025-10-17T17:50:57.896349,5.142701148986816,64.0,0.31274765729904175,build the game map,"• Brick and lumber are the most important resources at the
+See Illustration P. beginning of the game. You need both to build roads and
+3. Place the 18 number tokens as shown in Illustration Q:
+settlem...",2.165639877319336,15,0.8857269883155823,"build, you must pay specific combinations of resource cards","After you’re done, pass the dice to the player to your left, who
+You cannot build more pieces than what is available in your
+then continues the game with step 1. pool—a maximum of 5 settlements, 4 cit...",,,,,
+How does the robber work?,2025-10-17T17:50:57.897335,,,,,,3.7522807121276855,58,0.911453127861023,roBBer,"robber on the same hex. The robber begins the game in the desert Y. After moving the robber, your turn continues with the trade
+It is moved only by rolling a “7” Y or playing phase. a Knight Y card. R...",0.9874856472015381,6.0,0.8367288112640381,settlements,"the robber is in the hex. A settlement is worth 1 victory point. Settlements are built on intersections Y (where
+Illustration L 3 hexes meet or 1 or 2 hexes meet the frame). You share in all of the re..."
+What happens when I roll a 7?,2025-10-17T17:50:57.897358,4.8170671463012695,24.0,0.343500554561615,"build, you must pay specific combinations of resource cards","You may play
+If you roll a “7,” no one receives any resources. any number of victory point cards during your
+Instead, every player who has more than 7 resource cards
+turn, even during the turn you pur...",3.508244276046753,53,1.239324927330017,build in the same turn.,"There are
+2 different kinds of trade: rollinG a “7” and aCtivatinG the roBBer
+• Domestic trade Y and
+If you roll a “7” for resource production, none of the players
+• Maritime trade Y. receive resource...",,,,,
+How do I win the game?,2025-10-17T17:50:57.897363,,,,,,3.3111112117767334,23,1.1685645580291748,"build, you must pay specific combinations of resource cards","Development cards never go back into the supply, and you Victory Point Cards (Orange Frame) Y
+cannot buy development cards if the supply is empty. You must keep victory point cards hidden. Keep your d...",,,,,
